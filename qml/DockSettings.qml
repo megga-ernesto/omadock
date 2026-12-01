@@ -15,6 +15,7 @@ Ui.BorderSurface {
   readonly property color accent: C.Color.accent
   readonly property color line: Qt.rgba(ink.r, ink.g, ink.b, 0.14)
   readonly property color card: Qt.rgba(ink.r, ink.g, ink.b, 0.055)
+  readonly property int hairline: C.Style.spacing.hairline ?? C.Style.space(1)
 
   function takeFocus() { closeButton.forceActiveFocus() }
 
@@ -353,7 +354,7 @@ Ui.BorderSurface {
     implicitHeight: groupBody.implicitHeight + inset * 2
     radius: C.Style.cornerRadius
     color: panel.card
-    border.width: C.Style.spacing.hairline
+    border.width: panel.hairline
     border.color: panel.line
 
     ColumnLayout {
@@ -385,7 +386,7 @@ Ui.BorderSurface {
     implicitHeight: choiceRow.implicitHeight + 6
     radius: Math.min(C.Style.cornerRadius, C.Style.space(8))
     color: Qt.rgba(panel.ink.r, panel.ink.g, panel.ink.b, 0.055)
-    border.width: C.Style.spacing.hairline
+    border.width: panel.hairline
     border.color: panel.line
 
     RowLayout {
@@ -426,7 +427,7 @@ Ui.BorderSurface {
 
           background: Rectangle {
             radius: Math.min(C.Style.cornerRadius, C.Style.space(6))
-            border.width: option.activeFocus || option.selected ? C.Style.spacing.hairline : 0
+            border.width: option.activeFocus || option.selected ? panel.hairline : 0
             border.color: option.activeFocus ? panel.accent : panel.line
             color: option.selected ? C.Style.selectedFillFor(panel.ink, panel.accent)
               : option.hovered ? C.Style.hoverFillFor(panel.ink, panel.accent) : "transparent"

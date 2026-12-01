@@ -404,8 +404,8 @@ var appearanceRanges = {
   iconSize: [24, 64, 36],
   iconSpacing: [0, 24, 10],
   hoverZoom: [0, 60, 38],
-  padding: [2, 24, 5],
-  edgeGap: [0, 24, 6],
+  padding: [2, 24, 2],
+  edgeGap: [0, 24, 1],
   radius: [0, 36, 20],
   borderWidth: [0, 4, 1],
   transparency: [0, 100, 20]

@@ -72,6 +72,8 @@ Choose the icon size, spacing, zoom, inner padding, edge distance, corner radius
 
 Each appearance control has a reset button. **Reset all settings** on that tab restores the defaults for Appearance.
 
+Dock padding defaults to **2** and the screen-edge gap defaults to **1**, leaving more room for tiled windows when the dock is fixed. Existing custom values are preserved.
+
 | Behavior | Appearance |
 | --- | --- |
 | ![Dock behavior settings showing the three layouts, app scope and visibility](docs/behavior.webp) | ![Appearance settings showing theme transparency, icon size, zoom and spacing](docs/appearance.webp) |

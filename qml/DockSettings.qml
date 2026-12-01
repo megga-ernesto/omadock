@@ -20,7 +20,7 @@ Ui.BorderSurface {
 
   onTabChanged: scroll.contentY = 0
   padding: C.Style.space(16)
-  radius: C.Style.space(16)
+  radius: C.Style.cornerRadius
   color: C.Color.popups.background
   borderSpec: C.Border.surfaceSpec("popups", "border", C.Color.popups.border, C.Style.normalBorderWidth)
   implicitHeight: frame.implicitHeight + contentTopInset + contentBottomInset
@@ -347,13 +347,13 @@ Ui.BorderSurface {
 
     required property string title
     default property alias controls: groupBody.data
-    readonly property int inset: C.Style.space(12)
+    readonly property int inset: C.Style.spacing.xxl
 
     Layout.fillWidth: true
     implicitHeight: groupBody.implicitHeight + inset * 2
-    radius: C.Style.space(11)
+    radius: C.Style.cornerRadius
     color: panel.card
-    border.width: 1
+    border.width: C.Style.spacing.hairline
     border.color: panel.line
 
     ColumnLayout {
@@ -362,7 +362,7 @@ Ui.BorderSurface {
       x: group.inset
       y: group.inset
       width: Math.max(0, group.width - group.inset * 2)
-      spacing: C.Style.space(8)
+      spacing: C.Style.spacing.rowGap
 
       Label {
         Layout.fillWidth: true
@@ -383,9 +383,9 @@ Ui.BorderSurface {
 
     Layout.fillWidth: true
     implicitHeight: choiceRow.implicitHeight + 6
-    radius: C.Style.space(8)
+    radius: Math.min(C.Style.cornerRadius, C.Style.space(8))
     color: Qt.rgba(panel.ink.r, panel.ink.g, panel.ink.b, 0.055)
-    border.width: 1
+    border.width: C.Style.spacing.hairline
     border.color: panel.line
 
     RowLayout {
@@ -425,8 +425,8 @@ Ui.BorderSurface {
           Keys.onEnterPressed: clicked()
 
           background: Rectangle {
-            radius: C.Style.space(6)
-            border.width: option.activeFocus || option.selected ? 1 : 0
+            radius: Math.min(C.Style.cornerRadius, C.Style.space(6))
+            border.width: option.activeFocus || option.selected ? C.Style.spacing.hairline : 0
             border.color: option.activeFocus ? panel.accent : panel.line
             color: option.selected ? C.Style.selectedFillFor(panel.ink, panel.accent)
               : option.hovered ? C.Style.hoverFillFor(panel.ink, panel.accent) : "transparent"

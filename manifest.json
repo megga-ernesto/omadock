@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "elmegga.omadock",
   "name": "OmaDock",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "author": "ElMeGGa",
   "description": "A configurable application dock for Omarchy Quattro with per-workspace layouts, window switching, and appearance controls.",
   "kinds": [

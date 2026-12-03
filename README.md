@@ -72,7 +72,7 @@ Choose the icon size, spacing, zoom, inner padding, edge distance, corner radius
 
 Each appearance control has a reset button. **Reset all settings** on that tab restores the defaults for Appearance.
 
-Dock padding defaults to **2** and the screen-edge gap defaults to **1**, leaving more room for tiled windows when the dock is fixed. Existing custom values are preserved.
+Icon size defaults to **28**, padding to **2**, and the screen-edge gap to **1**. In Always visible mode, the smaller footprint helps preserve stacked Dwindle splits on compact displays. Existing custom values are preserved.
 
 | Behavior | Appearance |
 | --- | --- |

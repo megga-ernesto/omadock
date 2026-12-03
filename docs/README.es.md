@@ -38,7 +38,7 @@ Si quieres volver al dock integrado y conservar OmaDock instalado, ejecuta `omar
 
 Ajusta tamaño y separación de iconos, zoom, margen interior, distancia al borde, redondeo y grosor del borde. El zoom inicial es 38% y se desactiva al ponerlo en 0%. La transparencia sigue al **Tema activo** por defecto o se puede ajustar en **Manual**. Los iconos conservan los colores de la familia activa. Puedes restablecer cada parámetro o recuperar todos los valores de la pestaña Apariencia.
 
-El margen interior predeterminado es **2** y la distancia al borde es **1**. Así el dock fijo deja más espacio a las ventanas en mosaico. Se conservan los valores personalizados existentes.
+El tamaño de icono predeterminado es **28**, el margen interior es **2** y la distancia al borde es **1**. En modo Siempre visible, el dock más compacto ayuda a conservar la división arriba y abajo de Dwindle en pantallas pequeñas. Se conservan los ajustes personalizados.
 
 [Ajustes de comportamiento](behavior.webp) · [Ajustes de apariencia](appearance.webp) · [Dock e indicadores](dock.webp) · [Confirmación de cierre forzado](force-confirmation.webp). Las capturas muestran ventanas y ajustes de ejemplo.
 

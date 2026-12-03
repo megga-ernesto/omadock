@@ -401,7 +401,7 @@ function pickClickWindow(mode, windows, workspaceId) {
 
 // Logical units before Omarchy's display scaling.
 var appearanceRanges = {
-  iconSize: [24, 64, 36],
+  iconSize: [24, 64, 28],
   iconSpacing: [0, 24, 10],
   hoverZoom: [0, 60, 38],
   padding: [2, 24, 2],

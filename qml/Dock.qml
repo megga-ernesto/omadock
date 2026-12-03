@@ -672,7 +672,7 @@ Item {
     settleLaunches()
     var unregistered = root.items.filter(function(item) { return !root.entryFor(item) }).length
     Qt.callLater(root.refreshClickBridge)
-    console.log("OmaDock 0.3.10 service loaded; " + unregistered + " running app groups without a launcher")
+    console.log("OmaDock 0.3.11 service loaded; " + unregistered + " running app groups without a launcher")
   }
 
   readonly property bool trackWindows: settings.visibility !== "autohide" && docks.instances.some(function(panel) {

@@ -14,7 +14,7 @@ OmaDock is a Quickshell service plugin for Omarchy Quattro. This release was tes
 omarchy plugin add https://github.com/megga-ernesto/omadock.git --enable --yes
 ```
 
-Omarchy enables OmaDock as a replacement for its built-in dock. Right-click the application grid at the end of the dock to open **Dock settings**. On a fresh setup, the dock is enabled for **Floating** workspaces. To reach settings from any layout, run:
+Omarchy enables OmaDock as a replacement for its built-in dock. Right-click the application grid at the end of the dock to open **Dock settings**. On a fresh setup, the dock is enabled in all three workspace layouts: **Floating**, **Tiling** (Dwindle), and **Scrolling**. To reach settings from any layout, run:
 
 ```sh
 omarchy-shell omarchy.dock settings

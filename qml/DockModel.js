@@ -417,7 +417,7 @@ var appearanceKeys = Object.keys(appearanceRanges).concat(["transparencyMode"])
 var workspaceModes = ["floating", "dwindle", "scrolling"]
 
 function selectedWorkspaceModes(value) {
-  if (!Array.isArray(value)) return ["floating"]
+  if (!Array.isArray(value)) return workspaceModes.slice()
   return workspaceModes.filter(function(mode) { return value.indexOf(mode) >= 0 })
 }
 

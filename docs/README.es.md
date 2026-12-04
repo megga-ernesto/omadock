@@ -14,7 +14,7 @@ OmaDock es un servicio de Quickshell para Omarchy Quattro. Esta versión se prob
 omarchy plugin add https://github.com/megga-ernesto/omadock.git --enable --yes
 ```
 
-Omarchy habilita OmaDock como reemplazo del dock integrado. Para abrir **Ajustes del dock**, haz clic derecho en la cuadrícula de aplicaciones. En una instalación nueva aparece en **Flotante**. También puedes abrir sus ajustes desde cualquier modo con `omarchy-shell omarchy.dock settings`.
+Omarchy habilita OmaDock como reemplazo del dock integrado. Para abrir **Ajustes del dock**, haz clic derecho en la cuadrícula de aplicaciones. En una instalación nueva aparece en los tres modos: **Flotante**, **Mosaico** (Dwindle) y **Tiras** (Scrolling). También puedes abrir sus ajustes desde cualquier modo con `omarchy-shell omarchy.dock settings`.
 
 ```sh
 omarchy plugin update elmegga.omadock --yes
